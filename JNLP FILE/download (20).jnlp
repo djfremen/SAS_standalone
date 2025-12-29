@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<jnlp spec="1.0" codebase="http://localhost:9080/tis2web/sas/client">
+	<information>
+		<title>Security Access Service V. 3.0.70</title>
+		<vendor>GM SPO</vendor>
+	</information>
+	<security>
+		<all-permissions />
+	</security>
+	<resources>
+		<j2se version="1.5+" />
+		<extension name="common" version="3.0.70"
+			href="http://localhost:9080/tis2web/jnlp.extension/common.jnlp" />
+
+		<jar href="sas-common.jar" version="3.0.70" />
+		<jar href="sas-client.jar" main="true" version="3.0.70" />
+		<nativelib href="sas-nativelibs.jar" version="3.0.70" />
+
+		<property name="task.execution.url" value="http://localhost:9080/tis2web/exectask" />
+		<property name="session.id" value="GLOBALTIS" />
+		<property name="locale" value="en_US" />
+		<property name="cookie" value="SlNFU1NJT05JRD0xODgwN0Y2MTg3NzY0N0Q3NTJCMEMzRjE2N0VDNUFEQQ==" />
+		<property name="register.swk" value="false" />
+		<property name="com.eoos.gm.tis2web.sas.client" value="true" />
+		<property name="eoos.ignore.persistent.proxy.settings" value="true" />
+		<property name="lci" value="eNpb85aBtbiIQTM5P1cvNT+/WC89V68ks9ioPDVJrzixWA8onpufp1dcWVySmqvn4+zJAAGMTAzMXgz8OZnJqXnFqS6lRYklmfl5Xgw8uYkVzjn5ydkumWlpQAXFqUVlqUUhmbmpxSWJuQUVBSDNrGoxEFPM3jUAjZqd9CJkEwCw5Snx" />
+		<property name="reglicinfo.url" value="https://tis2web.service.gm.com/tis2web/reglicinfo" />
+		<property name="reglicinfo.swk" value="785D249B388389124E99A69B6FE93B6D109F356E2E5DC050FAD481C9402C6034" />
+		<property name="reglicinfo.force" value="true" />
+
+	</resources>
+	<application-desc main-class="com.eoos.gm.tis2web.sas.client.Startup" />
+</jnlp>

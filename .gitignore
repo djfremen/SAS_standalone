@@ -1,0 +1,12 @@
+# Ignore compiled classes and temporary JNLPs
+*.class
+*.jnlp
+!JNLP FILE/download (20).jnlp
+
+# Ignore OS files
+Thumbs.db
+.DS_Store
+
+# Ignore Python cache
+__pycache__/
+*.pyc
